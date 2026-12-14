@@ -25,7 +25,6 @@ import {
 
 const navLinks = [
   { href: "/", label: "Accueil" },
-  { href: "/shop", label: "Voitures" },
   { href: "/construction", label: "Matériaux" },
   { href: "/subscriptions", label: "Abonnements" },
 ];

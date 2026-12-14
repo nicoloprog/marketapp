@@ -15,15 +15,15 @@ const videoUrls = {
 };
 
 const frenchPoints = [
-  "Comparez rapidement les prix de produits, pièces automobiles et matériaux.",
-  "Obtenez des résultats adaptés à votre région lorsque la localisation est autorisée.",
-  "Gardez le contrôle avec un compte, un abonnement et une limite de recherches claire.",
+  "Écrire seulement le nom du produit pour obtenir des résultats précis (ex: Ventilateur Dyson, iPhone 15 Pro Max , Gucci Ophidia, )",
+  "Garder la recherche la plus courte possible pour obtenir les meilleurs résultats ( Aucun adjectifs, aucun mot inutile )",
+  "Activer la localisation pour obtenir des résultats adaptés à votre région",
 ];
 
 const englishPoints = [
-  "Quickly compare prices for products, vehicle parts, and construction materials.",
-  "Get results adapted to your region when location access is enabled.",
-  "Stay in control with your account, subscription, and clear monthly search limit.",
+  "Type only the product name to get accurate results (ex: Dyson Fan, iPhone 15 Pro Max, Gucci Ophidia, )",
+  "Keep the search as short as possible to get the best results (No adjectives, no unnecessary words)",
+  "Enable location to get results tailored to your region",
 ];
 
 function VideoPanel({ label, videoUrl }: { label: string; videoUrl: string }) {
@@ -82,10 +82,9 @@ export default function ExplicationPage() {
             </h1>
             <p className="mt-5 max-w-2xl text-base leading-7 text-slate-300">
               BanditPrice vous aide à trouver rapidement les meilleurs prix en
-              regroupant des résultats utiles pour vos achats, vos pièces de
-              véhicule et vos matériaux. L'objectif est simple : comparer plus
-              vite, choisir plus clairement et éviter de perdre du temps entre
-              plusieurs sites.
+              regroupant des résultats utiles pour vos achats. L'objectif est de
+              comparer plus vite, choisir plus clairement et éviter de perdre du
+              temps entre plusieurs sites.
             </p>
             <PointList points={frenchPoints} />
           </div>
