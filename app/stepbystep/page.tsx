@@ -41,7 +41,7 @@ function VideoPanel({ label, videoUrl }: { label: string; videoUrl: string }) {
             preload="metadata"
             playsInline
           >
-            Votre navigateur ne supporte pas la lecture vidéo.
+            Votre navigateur ne supporte pas la lecture vidéo
           </video>
         ) : (
           <div
